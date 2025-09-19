@@ -1,0 +1,22 @@
+{
+  "name": "chatdpt-react-agent",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --env-file=.env agent.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/core": "^0.3.68",
+    "@langchain/groq": "^0.2.3",
+    "@langchain/langgraph": "^0.4.3",
+    "@langchain/tavily": "^0.1.5",
+    "dotenv": "^17.2.2",
+    "zod": "^3.25.76"
+  }
+}
